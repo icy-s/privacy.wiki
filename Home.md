@@ -17,7 +17,7 @@ The email is checked to ensure it contains the "@" symbol.
 
 
 How to run this script:
-.
+
 1. Open program of your choice (Thonny/Visual Studio).
 
 2. Click File -> Open and select the .py file.
