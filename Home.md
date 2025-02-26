@@ -10,3 +10,17 @@ The email is checked to ensure it contains the "@" symbol.
 3. The script uses a pre-defined HTML template (privacy_template.html) to dynamically insert the collected information into the HTML structure.
 
 4. After the files are generated, the script saves them and confirms their successful creation with a message.
+
+
+
+
+
+
+How to run this script:
+.
+1. Open program of your choice (Thonny/Visual Studio).
+
+2. Click File -> Open and select the .py file.
+
+3. In Thonny, you can run the script by pressing F5 or clicking Run button (green triangle).
+In Visual Studio, you also can run file by clicking green Run button.
