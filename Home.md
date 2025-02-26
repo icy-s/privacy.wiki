@@ -24,5 +24,5 @@ How to run this script:
 
 2. Click File -> Open and select the .py file.
 
-3. In Thonny, you can run the script by pressing F5 or clicking Run button (green triangle).
+3. In Thonny, you can run the script by pressing F5 or clicking Run button (green triangle).<br>
 In Visual Studio, you also can run file by clicking green Run button.
