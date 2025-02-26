@@ -12,7 +12,7 @@ The email is checked to ensure it contains the "@" symbol.
 4. After the files are generated, the script saves them and confirms their successful creation with a message.
 
 
-
+<br>
 
 
 
