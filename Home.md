@@ -1,0 +1,1 @@
+To run the file, compile it with Python interpeter (Thonny, Visual Studio) and you will get ready-to-use .html and .json file.
