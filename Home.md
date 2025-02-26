@@ -1,5 +1,7 @@
 This Python script (smoking.py) gathers user input to generate a privacy policy in both JSON and HTML formats. It ensures that the provided email is valid and prompts the user for information regarding data collection, usage, storage duration, and cookie preferences.
 
+<br>
+
 Here’s how it works:
 
 1. The script prompts the user to enter the company name, email address, details about data collection, usage, data retention period, and cookie preferences.
